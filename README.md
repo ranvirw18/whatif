@@ -1,16 +1,35 @@
-# React + Vite
+# WHAT IF?
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+An interactive playground of first-person simulations and sandboxes. Built with React, Vite, Tailwind CSS, and Framer Motion.
 
-Currently, two official plugins are available:
+## Experiences
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **The Concert**: perform at an arena. Pick a role and venue, go backstage, play the set, then the encore.
+- **The Anchor**: host a live TV broadcast with a teleprompter and camera switching.
+- **The Final Over**: bat the last over of a cricket World Cup final.
+- **The Final Kick**: sudden-death penalty shootout in a football World Cup final.
+- **Digital Chaos**: generative art and particle physics sandbox.
+- **What If Earth?**: change gravity, moons, and other planetary constants.
 
-## React Compiler
+Sound effects are generated procedurally in `src/sound/audioEngine.js`, so there are no audio files.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Stack
 
-## Expanding the Oxlint configuration
+React, Vite, Tailwind CSS, Framer Motion, React Router, Lucide icons.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
+
+## Structure
+
+```
+src/
+  App.jsx          routes
+  pages/           HomePage and one folder per experience
+  components/      Navbar, Footer, AboutModal, HeroInteractiveElement
+  sound/           audioEngine.js
+```
